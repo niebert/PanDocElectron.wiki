@@ -1,0 +1,2 @@
+Welcome to the PanDocElectron wiki!
+* v0.9.4 The release offers the feature to download WikiMedia Source text and process the downloaded source text with PanDoc. Furthermore the content is parsed and checked if there are additional files references for media (images, audio, video, ....) inserted in the source text. PanDocElectron will create a download page for all media used in the wikimedia article.
